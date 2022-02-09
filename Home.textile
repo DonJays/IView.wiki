@@ -1,14 +1,2 @@
 Welcome to the IView wiki!
 
-
-PFMC is a UNIX-based data warehouse with associated batch processing  which contains policy/benefit level information.  It is a single consistent source of measurements to analyze the financial performance of individual life products administered on the AOS, Vantage, LifePRO, IWP, IBM (PGL,) FAST and McCamish (PPVUL & Magnastar) platforms.  PFMC originated for the purpose of supporting the valuation function for ILI.  
-Mainframe programs (ADD  process) transforms the data feed from the administrative system into files that mirror PFMC database tables. This process is maintained by Enterprise System Service(ESS)
-Unix Components then loads the transformed data into PFMC DB2 tables.  
-Mainframe VMF process transforms the data feed from the administrative system to produce the UL/LM Master Valuation Master File (VMF) to feed the UL / LM Master Reserve calculation engine.
-Main consumers of PFMC data are Valuation, Reinsurance, Experience and Assumptions, Dividends, Modelling & Reporting(ie, Financial, Sales etc)
-PFMC provides a product-oriented view of policies rather than a system/platform view. Also, PFMC date warehouse is referred as  ""hub"",  a source for feeds of data to various systems.
-
-
-
-
-
